@@ -1,5 +1,5 @@
 {
- "key": "d201b933",
+ "key": "9ce25250",
  "stars": 0,
  "contributions": 60,
  "repos": 41,
@@ -102,9 +102,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
